@@ -1,0 +1,26 @@
+{
+  "name": "cypress-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open",
+    "cy:chrome": "cypress open --browser chrome"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/katerynakorcheva/cypress-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/katerynakorcheva/cypress-practice/issues"
+  },
+  "homepage": "https://github.com/katerynakorcheva/cypress-practice#readme",
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}
