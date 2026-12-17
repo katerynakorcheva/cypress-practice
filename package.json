@@ -6,7 +6,9 @@
   "scripts": {
     "test": "cypress run",
     "cy:open": "cypress open",
-    "cy:chrome": "cypress open --browser chrome"
+    "cy:chrome": "cypress open --browser chrome",
+    "test:qauto": "cypress run --config-file qauto.config.js --spec cypress/e2e/signin.cy.js,cypress/e2e/garage.cy.js",
+    "test:qauto2": "cypress run --config-file qauto2.config.js --spec cypress/e2e/signin.cy.js,cypress/e2e/garage.cy.js"
   },
   "repository": {
     "type": "git",
@@ -21,6 +23,7 @@
   },
   "homepage": "https://github.com/katerynakorcheva/cypress-practice#readme",
   "devDependencies": {
-    "cypress": "^16.5.0"
+    "cypress": "^16.5.0",
+    "cypress-mochawesome-reporter": "^5.0.0"
   }
 }

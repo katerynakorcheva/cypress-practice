@@ -1,0 +1,4 @@
+export default {
+    "HOME_PAGE": "/",
+    "GARAGE_PAGE": "/panel/garage"
+};
